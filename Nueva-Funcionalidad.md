@@ -1,7 +1,7 @@
 # Nueva Funcionalidad: Descarga de Productos en PDF
 
 ## Descripción
-Se ha agregado un botón en la vista de detalles de producto que permite descargar la información del producto en formato PDF. Esta funcionalidad mejora la usabilidad del sistema, permitiendo a los usuarios guardar o imprimir los detalles del producto fácilmente.
+Será agregado un botón en la vista de detalles de producto que permite descargar la información del producto en formato PDF. Esta funcionalidad mejora la usabilidad del sistema, permitiendo a los usuarios imprimir los detalles del producto fácilmente.
 
 ## Ubicación
 Componente: ProductDetails.tsx
@@ -41,3 +41,10 @@ const handleDownloadPDF = () => {
 
 ## Resultado
 Al hacer clic en el botón "Descargar PDF", el navegador descarga automáticamente un archivo con los datos del producto, nombrado como [NombreDelProducto].pdf.
+
+
+## Beneficios
+* Acceso rápido a información fuera de línea.
+* Compatible con impresoras.
+* Facilita compartir información por correo o mensajería.
+* Útil para catálogos, reportes o cotizaciones.
