@@ -6,37 +6,38 @@ Será agregado un botón en la vista de detalles de producto que permite descarg
 ## Ubicación
 Componente: ProductDetails.tsx
 
-### Ruta: client/src/components/ProductDetails.tsx
+### Ruta: 
+`client/src/components/ProductDetails.tsx`
 
 ## Tecnología utilizada
 Librería: jsPDF
 
 ## Instalación:
-npm install jspdf
+`npm install jspdf`
 
 
 ## Implementación
 Se agregó un botón que llama a la función handleDownloadPDF, la cual genera un archivo PDF con el nombre, precio y disponibilidad del producto.
 
 ## Fragmento de código relevante:
-import jsPDF from "jspdf"
+`import jsPDF from "jspdf"`
 
-const handleDownloadPDF = () => {
-    const doc = new jsPDF()
-    doc.text(`Nombre del producto: ${product.name}`, 10, 10)
-    doc.text(`Precio: ${formatCurrency(product.price)}`, 10, 20)
-    doc.text(`Disponible: ${product.availability ? "Sí" : "No"}`, 10, 30)
-    doc.save(`${product.name}.pdf`)
-}
+`const handleDownloadPDF = () => {`
+    `const doc = new jsPDF()`
+    `doc.text(`Nombre del producto: ${product.name}`, 10, 10)`
+    `doc.text(`Precio: ${formatCurrency(product.price)}`, 10, 20)`
+    `doc.text(`Disponible: ${product.availability ? "Sí" : "No"}`, 10, 30)`
+    `doc.save(`${product.name}.pdf`)`
+`}`
 
 
 ## Botón en la interfaz:
-<button
-    onClick={handleDownloadPDF}
-    className="text-green-600 hover:text-green-800"
->
-    Descargar PDF
-</button>
+`<button`
+    `onClick={handleDownloadPDF}`
+    `className="text-green-600 hover:text-green-800"`
+`>`
+    `Descargar PDF`
+`</button>`
 
 
 ## Resultado
