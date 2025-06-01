@@ -9,7 +9,8 @@ version 1.0.0
 * Componentes reutilizables: ProductList, ProductForm, ProductDetail.
 * Comunicación API centralizada vía ProductService.ts.
 * Validación de formularios con alertas de error visibles para el usuario.
-* Nuevo: Implementación de cambio de tema (oscuro/claro) con almacenamiento en Local Storage.
+* Nueva funcionalidad: Botón para descargar información de productos en PDF.
+Cada producto tiene un botón "Descargar PDF" que genera un archivo con nombre, descripción y precio del producto usando la librería jsPDF.
 
 ## Backend (Servidor)
 1. Node.js + Express + TypeScript.
